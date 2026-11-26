@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 
 const line =
-  "My grandmother said a man who is kind only when someone is watching is just rehearsing — forty years on, I still watch how people treat the ones who cannot answer back.";
+  "My grandmother said a man who is kind only when someone is watching is just rehearsing — forty years on, I still judge people by how they treat the ones who cannot answer back.";
 
 // Gate guard: the scorer only accepts a single line of 1..200 characters
 // (counted with the trailing newline this program writes).
