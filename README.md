@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> My grandmother said a man who is kind only when someone is watching is just rehearsing — forty years on, I still judge people by how they treat the ones who cannot answer back.
+> My grandmother said a man who is kind only when someone is watching is just rehearsing — forty years on, I still judge a person by how they treat the ones who cannot answer back.
